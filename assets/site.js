@@ -24,6 +24,7 @@
     if (href.indexOf('mailto:') === 0) track('contact_clicked', { channel: 'email', place: placeOf(a) });
     else if (href.indexOf('linkedin.com') > -1) track('contact_clicked', { channel: 'linkedin', place: placeOf(a) });
     else if (href.indexOf('play.google.com') > -1) track('store_clicked', { store: 'google_play', place: placeOf(a) });
+    else if (href.indexOf('financnimojster.si') > -1) track('project_opened', { project: 'financni_mojster', place: placeOf(a) });
     else if (a.hasAttribute('hreflang') && a.closest('.vp-lang')) track('language_switched', { to: a.getAttribute('hreflang') });
   });
   document.querySelectorAll('[data-copy]').forEach(function (b) {
